@@ -31,7 +31,7 @@ python mcp_server.py
 ### 2. スタンドアロン API (REST API)
 デフォルトでポート **8001** で稼働します。
 ```bash
-python stock_api.py
+python main.py
 ```
 - エンドポイント: `GET /analyze?ticker=7203.T` もしくは `POST /analyze` (JSON指定)
 
