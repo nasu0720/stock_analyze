@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment variables
+.env
+.venv
+venv/
+ENV/
+
+# Project specific
+*.md
+!README.md
+!walkthrough.md
+!implementation_plan.md
+!task_history.md
+# Exclude analysis results and charts
+*_analysis.md
+*.png
+kabutan_results.txt
+yf_cf_test.py
+test_mcp_client.py
+kabutan_test.py
+fastmcp_test.py
+tdnet_test.py
+tdnet_search_test.py

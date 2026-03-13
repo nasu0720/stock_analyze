@@ -1,0 +1,10 @@
+yfinance
+pandas
+numpy
+matplotlib
+ta
+mcp[cli]
+beautifulsoup4
+requests
+fastapi
+uvicorn
